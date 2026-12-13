@@ -1,0 +1,8 @@
+title: "Active Locale Knowledge Base"
+description: "Your city, your businesses, your community"
+url: "https://activelocale.github.io"
+theme: minima
+header_pages:
+  - index.md
+plugins:
+  - jekyll-seo-tag
