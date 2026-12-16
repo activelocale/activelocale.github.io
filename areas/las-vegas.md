@@ -1,0 +1,11 @@
+---
+title: "Las Vegas, NV on Active Locale"
+layout: page
+permalink: /areas/las-vegas/
+---
+
+Active Locale lists 48 businesses in Las Vegas, NV, giving residents a local view of the companies shaping everyday life in the city. Each entry reflects the directory's focus on neighborhood connection, surfacing the people and places that keep community activity moving in Las Vegas, NV.
+
+Coverage spans the categories active in Las Vegas, NV, organized so residents can scan listings by the type of business or service they're looking for. The directory treats this volume of listings as a snapshot of a working local economy, not a count alone — 48 entries representing a cross-section of what operates day to day in Las Vegas, NV.
+
+Browsing the Las Vegas, NV page shows the breadth behind that number: a directory built around one city, curated for the people who live and work in it.
